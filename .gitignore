@@ -1,0 +1,108 @@
+# ---- Core build artifacts ----
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / VS Code
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# VS Code settings (keep workspace settings if desired)
+!.vscode/*.json
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# NuGet
+*.nupkg
+*.snupkg
+# NuGet packages folder if restored locally (normally not present)
+packages/
+
+# Logs / Diagnostics
+*.log
+logs/
+Log*/
+
+# Coverage / test
+coverage/
+*.coverage
+*.coveragexml
+TestResults/
+
+# Generated files
+Generated*/
+__generated__/
+
+# Publish / deployment
+[Pp]ublish*/
+[Dd]ist/
+artifacts/
+
+# Temp
+*.tmp
+*.temp
+~$*
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Resharper / Rider / JetBrains
+_ReSharper*/
+*.ReSharper
+*.DotSettings.user
+.idea/
+
+# Rider plugin caches
+*.sln.iml
+
+# Entity Framework Core design-time
+Migrations/obj/
+
+# Optional: ignore local secrets & environment files
+secrets.json
+*.secret.json
+*.env
+.env.*
+
+# ASP.NET user secrets (outside project path usually)
+# but just in case they appear inside repo
+**/UserSecrets/
+
+# Certificates / Keys
+*.pfx
+*.p12
+*.key
+
+# Dump files
+*.dmp
+
+# Azure / publish profiles (if you add them, remove from ignore if needed)
+PublishProfiles/
+
+# Docker intermediate
+**/docker-compose.override.yml
+# If using build cache directories
+.docker/
+
+# Local database files (if using SQLite in future)
+*.db
+*.db-shm
+*.db-wal
+
+# Node (if front-end added later)
+node_modules/
+
+# Tooling caches
+.cache/
+.nuget/packages/
+
+# Exclude appsettings with local overrides (keep base)
+appsettings.Development.Local.json
+appsettings.*.local.json
+
+# Keep migrations (comment out next line if you want to ignore them)
+#!Migrations/

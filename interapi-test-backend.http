@@ -1,0 +1,6 @@
+@interapi_test_backend_HostAddress = http://localhost:5053
+
+GET {{interapi_test_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
